@@ -2,19 +2,19 @@
 # Conditional build:
 %bcond_with	tests		# test suite
 
-%define		kdeappsver	26.08.3
+%define		kdeappsver	26.12.0
 %define		kfver		6.25.0
 %define		qtver		6.9.0
 %define		kaname		akonadi
 Summary:	Akonadi - The PIM Storage Service
 Summary(pl.UTF-8):	Akonadi - usługa przechowywania danych PIM
 Name:		ka6-%{kaname}
-Version:	26.08.3
+Version:	26.12.0
 Release:	1
 License:	GPL v2+/LGPL v2.1+
 Group:		X11/Libraries
 Source0:	https://download.kde.org/stable/release-service/%{kdeappsver}/src/%{kaname}-%{version}.tar.xz
-# Source0-md5:	f7012e4943069a361fe8c7be9bb150e9
+# Source0-md5:	e5e9c12542fc45f5842199b319cd527c
 URL:		https://kde.org/
 BuildRequires:	Qt6Core-devel >= %{qtver}
 BuildRequires:	Qt6DBus-devel >= %{qtver}
@@ -183,17 +183,17 @@ rm -rf $RPM_BUILD_ROOT
 %attr(755,root,root) %{_bindir}/asapcat
 %attr(755,root,root) %{_bindir}/akonadi-db-migrator
 %{_libdir}/libKPim6AkonadiAgentBase.so.*.*.*
-%ghost %{_libdir}/libKPim6AkonadiAgentBase.so.6
+%ghost %{_libdir}/libKPim6AkonadiAgentBase.so.6.9
 %{_libdir}/libKPim6AkonadiCore.so.*.*.*
-%ghost %{_libdir}/libKPim6AkonadiCore.so.6
+%ghost %{_libdir}/libKPim6AkonadiCore.so.6.9
 %{_libdir}/libKPim6AkonadiPrivate.so.*.*.*
-%ghost %{_libdir}/libKPim6AkonadiPrivate.so.6
+%ghost %{_libdir}/libKPim6AkonadiPrivate.so.6.9
 %{_libdir}/libKPim6AkonadiWidgets.so.*.*.*
-%ghost %{_libdir}/libKPim6AkonadiWidgets.so.6
-%ghost %{_libdir}/libKPim6AkonadiAgentWidgetBase.so.6
-%{_libdir}/libKPim6AkonadiAgentWidgetBase.so.*.*
+%ghost %{_libdir}/libKPim6AkonadiWidgets.so.6.9
+%ghost %{_libdir}/libKPim6AkonadiAgentWidgetBase.so.6.9
+%{_libdir}/libKPim6AkonadiAgentWidgetBase.so.*.*.*
 %{_libdir}/libKPim6AkonadiXml.so.*.*.*
-%ghost %{_libdir}/libKPim6AkonadiXml.so.6
+%ghost %{_libdir}/libKPim6AkonadiXml.so.6.9
 %{_libdir}/qt6/plugins/designer/akonadi6widgets.so
 %dir %{_libdir}/qt6/plugins/pim6
 %dir %{_libdir}/qt6/plugins/pim6/akonadi
@@ -241,7 +241,7 @@ rm -rf $RPM_BUILD_ROOT
 %{_iconsdir}/hicolor/32x32/apps/akonadi.png
 %{_iconsdir}/hicolor/48x48/apps/akonadi.png
 %{_iconsdir}/hicolor/64x64/apps/akonadi.png
-%{_iconsdir}/hicolor/scalable/apps/akonadi.svgz
+%{_iconsdir}/hicolor/scalable/apps/akonadi.svg*
 # TODO subpackage
 %{_datadir}/kdevappwizard/templates/akonadiresource.tar.bz2
 %{_datadir}/kdevappwizard/templates/akonadiserializer.tar.bz2
